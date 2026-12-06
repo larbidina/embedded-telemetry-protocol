@@ -1,0 +1,4 @@
+*.exe
+test_crc
+test_ringbuf
+test_frame
