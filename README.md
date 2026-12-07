@@ -35,3 +35,31 @@ Requires gcc and make. Tests cover:
 - [ ] Send frames from an Arduino Uno (potentiometer on A0)
 - [ ] Python decoder with live plot (pyserial)
 - [ ] Error-injection benchmark: detection rate and throughput
+
+## Results
+
+### Live test (Arduino Uno, potentiometer on A0)
+
+| Metric | Value |
+|--------|-------|
+| Duration | 10 s |
+| Valid frames | 1005 |
+| CRC errors | 0 |
+| Measured rate | 100.0 frames/s |
+| Frame size | 11 bytes (about 1.1 kB/s at 115200 baud) |
+
+### Error injection (20,000 frames per type, Python)
+
+| Error type | Frames accepted wrongly |
+|------------|-------------------------|
+| 1 bit flipped | 0 |
+| 2 bits flipped | 0 |
+| Burst of 2-16 bits | 0 |
+| 3 bytes replaced | 0 |
+| 1 byte dropped | 0 |
+
+With zero failures out of 20,000 trials, the undetected-error rate is below 1.5e-4 (95% confidence). For random errors, the theoretical rate of a 16-bit CRC is 2^-16, about 1.5e-5, which is consistent with this result.
+
+Run it yourself:
+
+    python python/error_injection.py 20000
