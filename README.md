@@ -63,3 +63,9 @@ With zero failures out of 20,000 trials, the undetected-error rate is below 1.5e
 Run it yourself:
 
     python python/error_injection.py 20000
+
+## Diagrams
+
+![Frame format](docs/frame_format.png)
+
+![Test setup](docs/setup.png)
