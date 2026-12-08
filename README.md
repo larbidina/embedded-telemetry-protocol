@@ -32,9 +32,9 @@ Requires gcc and make. Tests cover:
 
 ## Roadmap
 
-- [ ] Send frames from an Arduino Uno (potentiometer on A0)
-- [ ] Python decoder with live plot (pyserial)
-- [ ] Error-injection benchmark: detection rate and throughput
+- [x] Send frames from an Arduino Uno (potentiometer on A0)
+- [x] Python decoder with live plot (pyserial)
+- [x] Error-injection benchmark: detection rate and throughput
 
 ## Results
 

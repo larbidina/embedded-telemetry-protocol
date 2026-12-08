@@ -1,0 +1,6 @@
+Do not touch the potentiometer. Reading COM3 for 10 s...
+Samples : 1001
+Mean    : 531.88 LSB
+Std dev : 0.33 LSB  (1.6 mV, assuming 5 V reference)
+Min/Max : 531 / 532  (peak-to-peak 1 LSB)
+Saved docs/noise_run.png and docs/noise_run.csv
